@@ -6,3 +6,4 @@ Bu depo, bilgisayar mühendisliği derslerinde yeni öğrendiğim temel konular�
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 18.12.2026 | C++ For Döngüsü | [donguler/for-dongusu.md](donguler/for-dongusu.md) |
